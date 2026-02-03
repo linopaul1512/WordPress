@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejericio n°2</title>
+</head>
+<body>
+
+     <h2>Formulario de Números</h2>
+    
+    <form action="index2.php" method="post">
+        
+        
+        <label for="numero1">Número 1:</label><br>
+        <input type="number" id="numero1" name="numero1" placeholder="número 1" required><br><br>
+        
+       <label for="numero2">Número 2:</label><br>
+        <input type="number" id="numero2" name="numero2" placeholder="número 2" required><br><br>
+        
+        
+        <button type="submit" value="Enviar">Enviar</button>
+</body>
+</html>
